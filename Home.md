@@ -1,3 +1,4 @@
 Welcome to the ECLM- wiki!
+class AgreementStatusWithDocHandler (GetAgreementStatusWithDocument)
 
-Class - AttachmentDataHandler (byurlmapping)
+Class - AttachmentDataHandler (byurlmapping) (getAttachmentData)
